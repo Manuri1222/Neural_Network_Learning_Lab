@@ -1,0 +1,4 @@
+Learning rate,Epochs,Activation,Training loss,Validation loss,Validation accuracy
+0.001,100,ReLU,0.7067,0.6978,0.537
+0.01,100,ReLU,0.687,0.6858,0.5
+0.1,100,ReLU,0.6272,0.6626,0.6296
